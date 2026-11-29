@@ -255,7 +255,7 @@ Process improvement
 | Mission | Role | Impact |
 |---|---|---|
 | **CHRIST (Deemed to be University), Bengaluru** | MCA Candidate | Building capability across analytics, business workflows, software systems, and quality engineering |
-| **Dell Technologies** | Senior Technician · 1 full year | Resolved hardware, software, OS, and connectivity issues; maintained technical documentation; achieved **100% CSAT for two quarters** |
+| **Dell Technologies** | Senior Technician · 1 year | Resolved hardware, software, OS, and connectivity issues; maintained technical documentation; achieved **100% CSAT for two quarters** |
 | **SAP Labs India** | Automation Testing Intern | Automated API test scenarios, validated responses, debugged failures, and improved test maintainability using Java, Postman, Git, IntelliJ, and Selenium |
 | **Prinston Smart Engineers** | Full-Stack Web Development Intern | Built responsive React pages, Node.js APIs, authentication, cart, filtering, inventory, admin, and order workflows |
 | **InternPe** | Python Intern | Developed Python automation and file-handling scripts; worked with debugging and data manipulation |
