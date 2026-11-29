@@ -7,11 +7,11 @@
 
 <br />
 
-<img src="./assets/credential-deck.svg" width="100%" alt="Animated LJ credential deck showing MCA at CHRIST University, one full year at Dell Technologies, former SAP Labs India intern, and Dell Campus Ambassador." />
+<img src="./assets/credential-deck.svg" width="100%" alt="Animated LJ credential deck showing MCA at CHRIST University, 1 year at Dell Technologies, former SAP Labs India intern, and Dell Campus Ambassador." />
 
 ### Data & Business Analysis · Technical Solutions · Quality Engineering
 
-<p align="center"><sub><strong>MCA @ CHRIST University</strong> · <strong>1 full year @ Dell Technologies</strong> · <strong>Former SAP Labs India Intern</strong> · <strong>Dell Campus Ambassador</strong></sub></p>
+<p align="center"><sub><strong>MCA @ CHRIST University</strong> · <strong>1 year at Dell Technologies</strong> · <strong>Former SAP Labs India Intern</strong> · <strong>Dell Campus Ambassador</strong></sub></p>
 
 <p>
   <a href="https://www.linkedin.com/in/lokraj-joshi11/"><img src="https://img.shields.io/badge/LinkedIn-Lokraj%20Joshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -276,36 +276,11 @@ Process improvement
 
 ---
 
-## Live Activity Layer
-
-<img src="./assets/activity/contribution-fx.svg" width="100%" alt="Animated live activity signal connecting contribution visuals" />
-
-### 3D Contribution World
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-</p>
-
-### Contribution Snake
+## Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Lokrajjoshi/Lokrajjoshi/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 </p>
-
----
-
-## Proof-of-Work Signals
-
-<p align="center">
-  <img src="./assets/activity/contribution-fx.svg" width="100%" alt="Animated contribution activity signal" />
-</p>
-
-`TESTED` · `VALIDATED` · `DOCUMENTED` · `DEPLOYED`
-
-- **Testing:** Selenium, Postman, API validation, native Node.js tests, debugging, and regression checks
-- **Data workflows:** SQL learning queries, fixed-seed datasets, exports, validation rules, and reporting assets
-- **Delivery:** GitHub Actions CI, GitHub Pages deployment, responsive controls, and reduced-motion support
-- **Architecture:** FastAPI, MERN, Canvas 2D, REST APIs, SQLite demo mode, and PostgreSQL-compatible configuration
 
 ---
 
