@@ -94,6 +94,7 @@ I work at the intersection of **business insight, technical operations, and qual
 |---|---|---|
 | **Student LMS** | Academic records and student workflows | React · Node.js · Express · MongoDB · CRUD APIs |
 | **Student Project Tracker** | Delivery status and structured project records | Tracking workflows · validation · project visibility |
+| **Smart Campus Support** | Campus support experience and risk signals | Python · Streamlit · SQLite · synthetic analytics · pytest |
 | **Diamond Commerce** | Product and order operations | Authentication · catalogue · cart · inventory · admin |
 | **Dell Trivia Arena** | Interactive browser experience | JavaScript · HTML · CSS · branching question logic |
 
