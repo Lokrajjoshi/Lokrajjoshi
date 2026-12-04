@@ -60,7 +60,7 @@ I work at the intersection of **business insight, technical operations, and qual
 | Business & Data Analysis | SQL, validation, reporting, workflow mapping, and decision-ready insight |
 | Technical Solutions | Python, Java, JavaScript, REST APIs, MERN systems, and troubleshooting |
 | Quality Engineering | Selenium, Postman, API validation, debugging, test coverage, and CI checks |
-| Technical Operations | One full year at Dell Technologies, incident resolution, documentation, CSAT, and stakeholder communication |
+| Technical Operations | 1 year at Dell Technologies, incident resolution, documentation, CSAT, and stakeholder communication |
 
 ---
 
