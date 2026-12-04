@@ -34,7 +34,7 @@
 
 </div>
 
-<p align="center"><sub><a href="#engineering-identity">IDENTITY</a> · <a href="#signal-garage">MISSION FLEET</a> · <a href="#capability-matrix">SIGNAL LAB</a> · <a href="#professional-flight-record">CAREER TELEMETRY</a> · <a href="#proof-of-work-signals">EVIDENCE CONSOLE</a> · <a href="#open-channel">OPEN CHANNEL</a></sub></p>
+<p align="center"><sub><a href="#engineering-identity">IDENTITY</a> · <a href="#signal-garage">MISSION FLEET</a> · <a href="#capability-matrix">SIGNAL LAB</a> · <a href="#professional-flight-record">CAREER TELEMETRY</a> · <a href="#open-channel">OPEN CHANNEL</a></sub></p>
 
 <div align="center">
 
