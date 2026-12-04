@@ -103,6 +103,15 @@ I work at the intersection of **business insight, technical operations, and qual
   <a href="https://github.com/Lokrajjoshi?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-0F172A?style=flat-square&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Lokrajjoshi/joshi-lms-react/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Lokrajjoshi/joshi-lms-react/quality-gate.yml?style=for-the-badge&label=LMS%20QUALITY" alt="Joshi LMS quality gate" /></a>
+  <a href="https://github.com/Lokrajjoshi/CIA3-Student-Tracker-System/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Lokrajjoshi/CIA3-Student-Tracker-System/quality-gate.yml?style=for-the-badge&label=TRACKER%20QUALITY" alt="Student Tracker quality gate" /></a>
+  <a href="https://github.com/Lokrajjoshi/dell-trivia-game/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Lokrajjoshi/dell-trivia-game/quality-gate.yml?style=for-the-badge&label=TRIVIA%20QUALITY" alt="Dell Trivia quality gate" /></a>
+  <a href="https://github.com/Lokrajjoshi/lj-signal-lab/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Lokrajjoshi/lj-signal-lab/quality-gate.yml?style=for-the-badge&label=SIGNAL%20LAB%20QUALITY" alt="LJ Signal Lab quality gate" /></a>
+</p>
+
+<sub>QUALITY TELEMETRY // public workflows are checked before release</sub>
+
 ---
 
 ## Interactive Mission — Multiverse Signal Runner
