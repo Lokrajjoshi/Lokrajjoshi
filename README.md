@@ -162,7 +162,7 @@ A visual project lane for systems that move from an unclear problem to a tested,
 
 **Problem:** Make validation and data-quality concepts interactive.  
 **Architecture:** Dependency-free ES modules · Canvas 2D · separated game engine · GitHub Pages.  
-**Validation:** Six native Node.js tests · collision logic · mission progression · telemetry.  
+**Validation:** 12 native Node.js tests · collision logic · mission progression · telemetry and fixture contracts.  
 **Outcome:** A live playable engineering demonstration.
 
 [Play Signal Runner](https://lokrajjoshi.github.io/multiverse-signal-runner/) · [View source](https://github.com/Lokrajjoshi/multiverse-signal-runner)
