@@ -132,7 +132,7 @@ I work at the intersection of **business insight, technical operations, and qual
 | System layer | Technical signal |
 |---|---|
 | Architecture | Dependency-free ES modules · Canvas 2D · separated domain engine |
-| Quality | 6 native Node.js tests covering scoring, hazards, validation, missions, and rank |
+| Quality | 12 native Node.js tests covering scoring, hazards, validation, missions, rank, and fixture contracts |
 | Analytics | Live integrity · coverage · insight · signal · combo · high-score telemetry |
 | Game logic | Collision model · validation pulse · boost state · mission progression · accessibility-aware controls |
 | Delivery | GitHub Actions CI · GitHub Pages deployment · responsive keyboard and touch controls |
