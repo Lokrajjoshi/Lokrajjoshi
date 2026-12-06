@@ -129,6 +129,7 @@ I work at the intersection of **business insight, technical operations, and qual
 
 <a href="https://lokrajjoshi.github.io/multiverse-signal-runner/"><img src="https://img.shields.io/badge/ENTER_THE_MULTIVERSE-00E5FF?style=for-the-badge&logo=githubpages&logoColor=07111f" alt="Enter the Multiverse game" /></a>
 <a href="https://github.com/Lokrajjoshi/multiverse-signal-runner"><img src="https://img.shields.io/badge/VIEW_SOURCE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View game source" /></a>
+<a href="https://github.com/Lokrajjoshi/multiverse-signal-runner/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/CONTRIBUTE-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="Read the Multiverse contribution guide" /></a>
 
 </div>
 
