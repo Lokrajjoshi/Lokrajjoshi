@@ -138,7 +138,7 @@ I work at the intersection of **business insight, technical operations, and qual
 | System layer | Technical signal |
 |---|---|
 | Architecture | Dependency-free ES modules · Canvas 2D · separated domain engine |
-| Quality | 13 native Node.js tests covering scoring, hazards, validation, missions, rank, and fixture contracts |
+| Quality | 14 native Node.js tests covering scoring, hazards, validation, missions, rank, and fixture contracts |
 | Analytics | Live integrity · coverage · insight · signal · combo · high-score telemetry |
 | Game logic | Collision model · validation pulse · boost state · mission progression · accessibility-aware controls |
 | Delivery | GitHub Actions CI · GitHub Pages deployment · responsive keyboard and touch controls |
@@ -166,7 +166,7 @@ A visual project lane for systems that move from an unclear problem to a tested,
 
 **Problem:** Make validation and data-quality concepts interactive.  
 **Architecture:** Dependency-free ES modules · Canvas 2D · separated game engine · GitHub Pages.  
-**Validation:** 13 native Node.js tests · collision logic · mission progression · telemetry and fixture contracts.  
+**Validation:** 14 native Node.js tests · collision logic · mission progression · telemetry and fixture contracts.  
 **Outcome:** A live playable engineering demonstration.
 
 [Play Signal Runner](https://lokrajjoshi.github.io/multiverse-signal-runner/) · [View source](https://github.com/Lokrajjoshi/multiverse-signal-runner)
