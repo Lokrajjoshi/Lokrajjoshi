@@ -70,14 +70,6 @@ I work at the intersection of **business insight, technical operations, and qual
 
 **CarePulse** is a synthetic, industry-neutral customer-experience intervention prototype. It connects customer signals, data-quality validation, explainable risk scoring, recovery workflows, and executive insight.
 
-| System layer | What it demonstrates |
-|---|---|
-| Experience intelligence | Silent-wait, customer-effort, experience-risk, recovery, and next-best-care calculations |
-| Data and analytics | Fixed-seed synthetic datasets, SQL learning queries, exports, Power BI assets, and validation workflows |
-| Application architecture | FastAPI, Jinja, SQLAlchemy, SQLite demo mode, and PostgreSQL-compatible configuration |
-| Quality and security | Role checks, organisation-scoped records, configurable thresholds, audit events, tests, and CI |
-| Integration | APIs, Postman collection, Java/Selenium starter suite, and event-driven simulation |
-
 <p align="center">
   <a href="https://github.com/Lokrajjoshi/CarePulse"><img src="https://img.shields.io/badge/OPEN_CAREPULSE-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Open CarePulse repository" /></a>
 </p>
@@ -87,14 +79,6 @@ I work at the intersection of **business insight, technical operations, and qual
 ## Supporting Project Worlds
 
 <img src="./assets/worlds/supporting-worlds.svg" width="100%" alt="Animated Student LMS, Project Tracker, Commerce and Dell Trivia worlds" />
-
-| World | System focus | Technology and outcome |
-|---|---|---|
-| **Student LMS** | Academic records and student workflows | React · Node.js · Express · MongoDB · CRUD APIs |
-| **Student Project Tracker** | Delivery status and structured project records | Tracking workflows · validation · project visibility |
-| **Smart Campus Support** | Campus support experience and risk signals | Python · Streamlit · SQLite · synthetic analytics · pytest |
-| **Diamond Commerce** | Product and order operations | Authentication · catalogue · cart · inventory · admin |
-| **Dell Trivia Arena** | Interactive browser experience | JavaScript · HTML · CSS · branching question logic |
 
 <p align="center">
   <a href="https://github.com/Lokrajjoshi/joshi-lms-react"><img src="https://img.shields.io/badge/STUDENT_LMS-6366F1?style=flat-square&logo=react&logoColor=white" alt="Student LMS repository" /></a>
