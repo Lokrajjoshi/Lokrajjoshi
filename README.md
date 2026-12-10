@@ -45,9 +45,18 @@
 
 ## Project Multiverse
 
-<img src="./assets/project-map.svg" width="100%" alt="Animated map of Lokraj Joshi's project multiverse" />
+<img src="./assets/project-map.svg" width="100%" alt="Animated map linking CarePulse incident analytics, Hamro College discovery and cost comparison, Smart Campus experience analytics, LJ Signal Lab data quality, and Multiverse Signal Runner." />
 
-Each world represents a practical system built around a different operational problem: customer-experience intelligence, academic workflows, delivery visibility, commerce operations, and interactive browser experiences.
+<p align="center">
+  <a href="https://github.com/Lokrajjoshi/CarePulse"><img src="https://img.shields.io/badge/CAREPULSE-INCIDENT_ANALYTICS-22D3EE?style=for-the-badge&logo=python&logoColor=07111f" alt="CarePulse incident analytics repository" /></a>
+  <a href="https://github.com/Lokrajjoshi/Hamro_College"><img src="https://img.shields.io/badge/HAMRO_COLLEGE-COLLEGE_DISCOVERY-8B5CF6?style=for-the-badge&logo=react&logoColor=white" alt="Hamro College repository" /></a>
+  <a href="https://github.com/Lokrajjoshi/smart-campus-support-dashboard"><img src="https://img.shields.io/badge/SMART_CAMPUS-EXPERIENCE_ANALYTICS-0EA5E9?style=for-the-badge&logo=streamlit&logoColor=white" alt="Smart Campus Support Dashboard repository" /></a>
+  <br />
+  <a href="https://github.com/Lokrajjoshi/lj-signal-lab"><img src="https://img.shields.io/badge/LJ_SIGNAL_LAB-DATA_QUALITY-14B8A6?style=for-the-badge&logo=python&logoColor=white" alt="LJ Signal Lab repository" /></a>
+  <a href="https://github.com/Lokrajjoshi/multiverse-signal-runner"><img src="https://img.shields.io/badge/SIGNAL_RUNNER-PLAYABLE_QA-F59E0B?style=for-the-badge&logo=github&logoColor=07111f" alt="Multiverse Signal Runner repository" /></a>
+</p>
+
+Five recruiter-focused project worlds: IT incident analytics in CarePulse; college discovery and cost comparison in Hamro College; student-service experience analytics in Smart Campus; explainable CSV data-quality reports in LJ Signal Lab; and a playable validation mission in Multiverse Signal Runner.
 
 ## Engineering Identity
 
