@@ -29,7 +29,6 @@
 
 <a href="https://lokrajjoshi.github.io/Lokrajjoshi/"><img src="./assets/racing-hud.svg" width="100%" alt="Animated LJ Signal Racing telemetry HUD" /></a>
 
-<img src="./assets/engagement-signal.svg" width="100%" alt="Animated Project Multiverse signal workflow: analyze, validate, ship." />
 
 </div>
 
