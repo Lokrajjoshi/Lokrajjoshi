@@ -46,13 +46,13 @@
  <circle r="3.5" fill="#5eead4" stroke="none"><animateMotion dur="3.4s" repeatCount="indefinite" path="M260 294 C272 307 296 312 326 326"/></circle>
  <circle r="3.5" fill="#c4b5fd" stroke="none"><animateMotion dur="3.8s" repeatCount="indefinite" path="M941 295 C900 308 856 314 818 326"/></circle>
 </g>
-<!-- Dell experience: customer problem-solving and service outcomes -->
+<!-- Dell experience: senior technician systems expertise -->
 <g transform="translate(160 194)">
  <rect width="198" height="100" fill="#08142a" stroke="#22d3ee" stroke-width="3"/><rect x="8" y="8" width="182" height="18" fill="#10294a"/>
  <text x="16" y="21" fill="#a5f3fc" font-family="monospace" font-size="10" font-weight="bold" letter-spacing="1">1 YEAR AT DELL</text>
- <text x="16" y="43" fill="#d9e9f5" font-family="monospace" font-size="8">TECH SUPPORT · CSAT</text>
+ <text x="16" y="43" fill="#d9e9f5" font-family="monospace" font-size="8">SENIOR TECHNICIAN</text>
  <path d="M22 61H171" stroke="#355474" stroke-width="2"/><g fill="#22d3ee"><circle cx="27" cy="61" r="4"/><circle cx="96" cy="61" r="4"/><circle cx="166" cy="61" r="4"/></g>
- <text x="16" y="81" fill="#a5f3fc" font-family="monospace" font-size="7">LISTEN</text><text x="72" y="81" fill="#cde7f7" font-family="monospace" font-size="7">DIAGNOSE</text><text x="144" y="81" fill="#5eead4" font-family="monospace" font-size="7">RESOLVE</text>
+ <text x="16" y="81" fill="#a5f3fc" font-family="monospace" font-size="7">HARDWARE</text><text x="72" y="81" fill="#cde7f7" font-family="monospace" font-size="7">OS / SOFTWARE</text><text x="144" y="81" fill="#5eead4" font-family="monospace" font-size="7">NETWORKS</text>
  <circle cx="27" cy="61" r="7" fill="none" stroke="#67e8f9" stroke-width="1.5"><animate attributeName="r" values="5;9;5" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.4s" repeatCount="indefinite"/></circle>
 </g>
 <!-- SAP Labs experience: test automation and API validation -->
