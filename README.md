@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://lokrajjoshi.github.io/Lokrajjoshi/"><img src="./assets/multiverse-hero.svg" width="100%" alt="Open Lokraj Joshi Project Multiverse — interactive identity portal" /></a>
+<a href="https://lokrajjoshi.github.io/Lokrajjoshi/"><img src="./assets/coding-workspace.svg" width="100%" alt="Lokraj Joshi coding at his desk while data, API, and quality engineering project worlds orbit around the LJ workspace. Open the interactive Project Multiverse portal." /></a>
 
 <br />
 
