@@ -1,112 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
-<title id="title">Lokraj Joshi — building through the Multiverse</title>
-<desc id="desc">A student developer works at a glowing desk as project dashboards, data signals, and tiny animated spacecraft surround the workspace.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+<title id="title">Lokraj Joshi’s Multiverse coding room</title>
+<desc id="desc">Original animated pixel-art room: Lokraj codes at a multi-screen desk overlooking Bengaluru at night. Data charts, API checks, quality signals, project worlds, and an LJ signal craft animate around the workspace.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#0b1633"/><stop offset="1" stop-color="#140d2d"/></linearGradient>
-  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e2545"/><stop offset="1" stop-color="#10132d"/></linearGradient>
-  <linearGradient id="beam"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".8"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
-  <linearGradient id="shirt"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
-  <radialGradient id="portal"><stop stop-color="#22d3ee" stop-opacity=".3"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity=".08"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
-  <clipPath id="round"><rect width="1200" height="560" rx="28"/></clipPath>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#071126"/><stop offset=".62" stop-color="#101d40"/><stop offset="1" stop-color="#211844"/></linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#111a32"/><stop offset="1" stop-color="#080d1c"/></linearGradient>
+  <linearGradient id="monitor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102d50"/><stop offset="1" stop-color="#111334"/></linearGradient>
+  <linearGradient id="cyanGlow"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="25"/></filter>
+  <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#73dfff" stroke-opacity=".09"/></pattern>
+  <clipPath id="scene"><rect width="1200" height="620" rx="28"/></clipPath>
 </defs>
-<g clip-path="url(#round)">
-<rect width="1200" height="560" fill="url(#bg)"/>
-<rect width="1200" height="560" fill="url(#grid)"/>
-<ellipse cx="650" cy="365" rx="480" ry="230" fill="url(#portal)" filter="url(#soft)"/>
-<path d="M0 456 Q270 420 540 456 T1200 450" fill="none" stroke="url(#beam)" stroke-width="2"/>
-<g fill="#dffcff">
-  <circle cx="86" cy="92" r="2"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
-  <circle cx="412" cy="68" r="1.5"><animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/></circle>
-  <circle cx="1040" cy="100" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
-  <circle cx="1120" cy="330" r="1.5"><animate attributeName="opacity" values=".25;.8;.25" dur="3.6s" repeatCount="indefinite"/></circle>
-  <circle cx="145" cy="322" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+<g clip-path="url(#scene)">
+<!-- room / night sky -->
+<rect width="1200" height="620" fill="url(#sky)"/>
+<rect x="26" y="26" width="1148" height="568" fill="none" stroke="#254267" stroke-width="3"/>
+<path d="M30 400H1170V594H30Z" fill="url(#floor)"/>
+<ellipse cx="615" cy="395" rx="435" ry="175" fill="#0da9d2" opacity=".09" filter="url(#soft)"/>
+<!-- window, city -->
+<rect x="58" y="92" width="1080" height="265" fill="#080f26" stroke="#365579" stroke-width="5"/>
+<rect x="68" y="102" width="1060" height="245" fill="url(#sky)"/>
+<circle cx="1017" cy="157" r="42" fill="#c4e9ff" opacity=".13"/>
+<circle cx="1017" cy="157" r="28" fill="#c4e9ff" opacity=".72"/>
+<g fill="#e9fbff">
+ <rect x="144" y="143" width="5" height="5"><animate attributeName="opacity" values=".15;1;.15" dur="2.7s" repeatCount="indefinite"/></rect>
+ <rect x="302" y="177" width="4" height="4"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite"/></rect>
+ <rect x="802" y="132" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></rect>
+ <rect x="1091" y="211" width="4" height="4"><animate attributeName="opacity" values=".1;.9;.1" dur="3s" repeatCount="indefinite"/></rect>
 </g>
-<!-- identity header -->
-<g font-family="Consolas,monospace">
-  <text x="62" y="58" fill="#67e8f9" font-size="12" letter-spacing="4">PROJECT MULTIVERSE</text>
-  <text x="1138" y="58" text-anchor="end" fill="#93a9ca" font-size="10" letter-spacing="2">LEARN / BUILD / SHIP</text>
-  <path d="M62 78H1138" stroke="#29415f"/>
+<!-- skyline -->
+<g fill="#101d3a">
+ <path d="M72 347V276H145V347M154 347V246H209V347M218 347V287H298V347M307 347V221H373V347M382 347V268H451V347M462 347V242H526V347M537 347V292H604V347M615 347V254H685V347M697 347V219H752V347M765 347V277H843V347M852 347V238H918V347M927 347V281H1006V347M1015 347V248H1123V347"/>
 </g>
-<!-- floating work windows -->
-<g transform="translate(78 130)">
-  <rect width="230" height="116" rx="14" fill="#07162b" stroke="#22d3ee" stroke-opacity=".75"/>
-  <circle cx="20" cy="20" r="4" fill="#22d3ee"/>
-  <text x="36" y="24" fill="#c9f7ff" font-family="Consolas,monospace" font-size="10" letter-spacing="1.5">DATA / INSIGHT</text>
-  <path d="M20 85 C55 65 72 96 102 68 S152 84 208 45" fill="none" stroke="#22d3ee" stroke-width="2"/>
-  <path d="M20 92H208M20 61H208" stroke="#244260" stroke-dasharray="3 7"/>
-  <circle cx="102" cy="68" r="4" fill="#a78bfa"><animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite"/></circle>
-  <text x="20" y="108" fill="#7c9ab8" font-family="Consolas,monospace" font-size="8">SQL · REPORTING · DECISIONS</text>
+<g fill="#22d3ee" opacity=".65">
+ <path d="M170 265h8v9h-8zm18 0h8v9h-8zm-18 20h8v9h-8zm-18 30h8v9h-8zm163-78h8v10h-8zm18 0h8v10h-8zm-18 22h8v10h-8zm18 22h8v10h-8zm155-25h8v10h-8zm18 0h8v10h-8zm59 12h8v10h-8zm18 0h8v10h-8zm94-43h8v10h-8zm18 0h8v10h-8zm-18 22h8v10h-8zm99 35h8v10h-8zm18 0h8v10h-8zm-18 20h8v10h-8zm184-30h8v10h-8zm18 0h8v10h-8zm18 20h8v10h-8z"/>
 </g>
-<g transform="translate(895 126)">
-  <rect width="225" height="120" rx="14" fill="#0b1530" stroke="#a78bfa" stroke-opacity=".8"/>
-  <circle cx="20" cy="20" r="4" fill="#a78bfa"/>
-  <text x="36" y="24" fill="#e9ddff" font-family="Consolas,monospace" font-size="10" letter-spacing="1.5">QUALITY / CONTROL</text>
-  <rect x="20" y="42" width="185" height="24" rx="6" fill="#101f3b" stroke="#284260"/>
-  <text x="31" y="58" fill="#9db7d8" font-family="Consolas,monospace" font-size="9">API response</text>
-  <text x="193" y="58" text-anchor="end" fill="#5eead4" font-family="Consolas,monospace" font-size="9">VALID</text>
-  <rect x="20" y="74" width="185" height="24" rx="6" fill="#101f3b" stroke="#284260"/>
-  <text x="31" y="90" fill="#9db7d8" font-family="Consolas,monospace" font-size="9">Workflow check</text>
-  <text x="193" y="90" text-anchor="end" fill="#5eead4" font-family="Consolas,monospace" font-size="9">PASS</text>
+<g fill="#a78bfa" opacity=".55">
+ <path d="M232 304h8v9h-8zm18 0h8v9h-8zm315-48h8v9h-8zm18 18h8v9h-8zm-57 38h8v9h-8zm363-48h8v9h-8zm18 19h8v9h-8z"/>
 </g>
-<!-- orbit arcs -->
-<ellipse cx="600" cy="344" rx="380" ry="140" fill="none" stroke="#2563eb" stroke-opacity=".22"/>
-<ellipse cx="600" cy="344" rx="310" ry="104" fill="none" stroke="#8b5cf6" stroke-opacity=".23"/>
-<path d="M225 344 Q600 220 975 344" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="4 12"/>
-<!-- coder chair and person -->
-<g>
-  <path d="M492 385 Q480 452 470 495 L718 495 Q694 445 690 386Z" fill="#101a33" stroke="#365075"/>
-  <path d="M535 377 Q514 392 508 434 L535 462 L655 462 L681 429 Q674 389 645 374Z" fill="url(#shirt)" stroke="#7dd3fc" stroke-width="2"/>
-  <path d="M537 409 Q583 437 652 405 L663 446 Q598 471 526 439Z" fill="#102c56" opacity=".9"/>
-  <path d="M550 381 Q535 345 551 315 Q566 286 605 290 Q642 293 650 327 Q654 348 640 382 L615 395 L570 392Z" fill="#dca77e"/>
-  <path d="M546 332 Q540 293 579 276 Q617 263 647 293 L657 325 Q634 307 612 309 Q585 307 565 327Z" fill="#131526"/>
-  <path d="M570 345Q580 351 589 345M612 344Q620 350 630 344" fill="none" stroke="#402c34" stroke-width="3" stroke-linecap="round"/>
-  <path d="M590 365Q603 371 617 364" fill="none" stroke="#8e4d52" stroke-width="2" stroke-linecap="round"/>
-  <path d="M530 414 Q493 421 468 449 L493 466 Q534 453 564 433Z" fill="#dca77e"/>
-  <path d="M650 414 Q697 421 735 444 L722 463 Q682 451 635 434Z" fill="#dca77e"/>
+<path d="M592 102V357M73 348H1128" stroke="#345276" stroke-width="5"/>
+<!-- floating worlds above desk -->
+<g transform="translate(160 194)">
+ <rect width="198" height="100" fill="#08142a" stroke="#22d3ee" stroke-width="3"/>
+ <rect x="8" y="8" width="182" height="18" fill="#10294a"/>
+ <text x="18" y="22" fill="#a5f3fc" font-family="monospace" font-size="11" letter-spacing="2">DATA SIGNAL</text>
+ <path d="M18 75h28V55h28v12h28V43h28v20h30" fill="none" stroke="#22d3ee" stroke-width="4"/>
+ <circle cx="130" cy="44" r="5" fill="#fff" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="1.8s" repeatCount="indefinite"/></circle>
 </g>
-<!-- desk -->
-<path d="M348 454H855L890 478H315Z" fill="#111b34" stroke="#456183" stroke-width="2"/>
-<path d="M386 480L370 536M818 480L840 536" stroke="#243855" stroke-width="12"/>
-<path d="M380 449L468 400L704 400L785 449Z" fill="#0b1024" stroke="#22d3ee" stroke-opacity=".7" filter="url(#glow)"/>
-<path d="M404 437L480 410H691L760 437Z" fill="url(#screen)" stroke="#365075"/>
-<g font-family="Consolas,monospace">
-  <text x="425" y="425" fill="#67e8f9" font-size="10">LJ // BUILDING SYSTEMS</text>
-  <text x="425" y="438" fill="#a78bfa" font-size="8">data = validate(signal)</text>
-  <text x="574" y="438" fill="#5eead4" font-size="8">✓ quality gate passed</text>
+<g transform="translate(844 190)">
+ <rect width="194" height="105" fill="#11132e" stroke="#8b5cf6" stroke-width="3"/>
+ <rect x="8" y="8" width="178" height="18" fill="#211a46"/>
+ <text x="18" y="22" fill="#ddd6fe" font-family="monospace" font-size="11" letter-spacing="2">QUALITY GATE</text>
+ <rect x="18" y="42" width="155" height="18" fill="#132642" stroke="#355474"/>
+ <text x="28" y="55" fill="#c6d7ea" font-family="monospace" font-size="10">API RESPONSE</text><text x="161" y="55" fill="#5eead4" font-family="monospace" font-size="9" text-anchor="end">PASS</text>
+ <rect x="18" y="72" width="155" height="18" fill="#132642" stroke="#355474"/>
+ <text x="28" y="85" fill="#c6d7ea" font-family="monospace" font-size="10">TEST SUITE</text><text x="161" y="85" fill="#5eead4" font-family="monospace" font-size="9" text-anchor="end">14/14</text>
 </g>
-<path d="M492 462H688L675 470H506Z" fill="#263a5a"/>
-<!-- floating project world icons -->
-<g font-family="Consolas,monospace" text-anchor="middle">
-  <g transform="translate(360 305)">
-    <circle r="27" fill="#07172a" stroke="#22d3ee"/><text y="4" fill="#67e8f9" font-size="10">SQL</text>
-    <animateTransform attributeName="transform" type="translate" values="360 305;360 298;360 305" dur="4s" repeatCount="indefinite"/>
-  </g>
-  <g transform="translate(832 302)">
-    <circle r="27" fill="#171431" stroke="#a78bfa"/><text y="4" fill="#d6c4ff" font-size="9">API</text>
-    <animateTransform attributeName="transform" type="translate" values="832 302;832 294;832 302" dur="4.6s" repeatCount="indefinite"/>
-  </g>
-  <g transform="translate(600 210)">
-    <circle r="32" fill="#0b2030" stroke="#5eead4"/><text y="4" fill="#99f6e4" font-size="8">TEST</text>
-    <animateTransform attributeName="transform" type="translate" values="600 210;600 202;600 210" dur="3.8s" repeatCount="indefinite"/>
-  </g>
-</g>
-<!-- tiny LJ signal craft gliding around -->
+<!-- pixel stars and floating mote sprites -->
 <g filter="url(#glow)">
-  <g>
-    <path d="M0 0L22 7L0 14L5 7Z" fill="#67e8f9"/><text x="8" y="10" fill="#07111f" font-family="Consolas,monospace" font-size="5" font-weight="bold">LJ</text>
-    <animateMotion dur="12s" repeatCount="indefinite" path="M210 370 C330 260 440 260 540 334 S800 425 988 314"/>
-  </g>
-  <g>
-    <path d="M0 0L18 6L0 12L4 6Z" fill="#fb923c"/>
-    <animateMotion dur="16s" repeatCount="indefinite" path="M1010 278 C900 210 790 230 706 310 S440 405 260 300"/>
-  </g>
+ <g fill="#22d3ee"><rect x="401" y="162" width="10" height="10"><animate attributeName="y" values="162;150;162" dur="3.5s" repeatCount="indefinite"/></rect><rect x="421" y="172" width="6" height="6"/><rect x="393" y="178" width="5" height="5"/></g>
+ <g fill="#a78bfa"><rect x="761" y="169" width="9" height="9"><animate attributeName="y" values="169;157;169" dur="4s" repeatCount="indefinite"/></rect><rect x="779" y="180" width="5" height="5"/></g>
 </g>
-<!-- footer identity -->
-<path d="M62 510H1138" stroke="#29415f"/>
-<text x="62" y="538" fill="#e9f3ff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">LOKRAJ JOSHI</text>
-<text x="1138" y="538" text-anchor="end" fill="#67e8f9" font-family="Consolas,monospace" font-size="10" letter-spacing="2">ANALYZE · DESIGN · VALIDATE · DELIVER</text>
+<!-- room shelves -->
+<path d="M62 374H287M916 374H1138" stroke="#365071" stroke-width="7"/>
+<g>
+ <rect x="94" y="329" width="34" height="42" fill="#152644"/><rect x="101" y="317" width="20" height="12" fill="#22d3ee" opacity=".8"/>
+ <rect x="132" y="342" width="35" height="29" fill="#1d2445"/><rect x="143" y="331" width="13" height="11" fill="#a78bfa"/>
+ <rect x="1050" y="334" width="24" height="37" fill="#172847"/><rect x="1054" y="324" width="16" height="10" fill="#5eead4"/>
+ <path d="M1090 369q8-46 24 0" fill="#1a584e"/><rect x="1088" y="367" width="31" height="7" fill="#7d4f4b"/>
+</g>
+<!-- desk monitors -->
+<g filter="url(#glow)">
+ <rect x="328" y="326" width="288" height="166" fill="#080d1c" stroke="#22d3ee" stroke-width="4"/>
+ <rect x="339" y="337" width="266" height="144" fill="url(#monitor)"/>
+ <rect x="339" y="337" width="266" height="144" fill="url(#scan)"/>
+ <rect x="339" y="337" width="266" height="20" fill="#142849"/>
+ <circle cx="352" cy="347" r="3" fill="#fb7185"/><circle cx="364" cy="347" r="3" fill="#fbbf24"/><circle cx="376" cy="347" r="3" fill="#5eead4"/>
+ <text x="391" y="351" fill="#d9f8ff" font-family="monospace" font-size="10" letter-spacing="1">LOKRAJ / SYSTEMS LAB</text>
+ <g font-family="monospace" font-size="11">
+  <text x="354" y="382" fill="#a78bfa">01</text><text x="378" y="382" fill="#67e8f9">def</text><text x="404" y="382" fill="#e0f2fe">analyze(signal):</text>
+  <text x="354" y="403" fill="#a78bfa">02</text><text x="378" y="403" fill="#c4b5fd">    insight =</text><text x="459" y="403" fill="#5eead4"> validate(data)</text>
+  <text x="354" y="424" fill="#a78bfa">03</text><text x="378" y="424" fill="#67e8f9">    return</text><text x="435" y="424" fill="#fb923c"> reliable_system</text>
+  <rect x="354" y="442" width="9" height="12" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+ </g>
+</g>
+<!-- side tablet: live analytics -->
+<g>
+ <rect x="654" y="350" width="165" height="123" fill="#090e20" stroke="#a78bfa" stroke-width="3"/>
+ <rect x="664" y="360" width="145" height="103" fill="#11152f"/>
+ <text x="675" y="379" fill="#ddd6fe" font-family="monospace" font-size="9" letter-spacing="1">PROJECT WORLDS</text>
+ <rect x="676" y="393" width="24" height="49" fill="#22d3ee" opacity=".65"><animate attributeName="height" values="24;49;31;49" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="710" y="408" width="24" height="34" fill="#8b5cf6" opacity=".75"><animate attributeName="height" values="34;20;38;34" dur="3.4s" repeatCount="indefinite"/></rect>
+ <rect x="744" y="399" width="24" height="43" fill="#5eead4" opacity=".75"><animate attributeName="height" values="43;28;49;43" dur="4.3s" repeatCount="indefinite"/></rect>
+ <rect x="778" y="415" width="20" height="27" fill="#fb923c" opacity=".8"><animate attributeName="height" values="27;42;21;27" dur="3.7s" repeatCount="indefinite"/></rect>
+</g>
+<!-- coder chair -->
+<path d="M429 457H640V541H411Z" fill="#10152b" stroke="#30496a" stroke-width="4"/>
+<path d="M448 478H622V530H448Z" fill="#1b2241"/>
+<!-- seated student, retro pixel silhouette, light-blue sweatshirt -->
+<g>
+ <!-- hair -->
+ <path d="M480 310h18v-18h36v-9h45v9h18v18h9v48h-9v18h-18v18h-72v-18h-18v-18h-9v-48h9z" fill="#171526"/>
+ <path d="M498 316h81v58h-81z" fill="#c98e6e"/>
+ <path d="M489 310h18v-18h36v-9h36v9h18v18h-18v9h-63v9h-27z" fill="#211b30"/>
+ <!-- face light from monitors -->
+ <rect x="507" y="331" width="9" height="7" fill="#f8d1a4"/><rect x="555" y="331" width="9" height="7" fill="#f8d1a4"/>
+ <rect x="520" y="354" width="36" height="5" fill="#8e4d52"/>
+ <!-- neck -->
+ <rect x="522" y="370" width="36" height="24" fill="#c98e6e"/>
+ <!-- body -->
+ <path d="M477 391h18v-9h90v9h18v91h-18v9h-90v-9h-18z" fill="#2563eb"/>
+ <path d="M495 400h90v72h-90z" fill="#299bd2"/>
+ <path d="M495 454h90v18h-90z" fill="#1e4b91"/>
+ <!-- arm reach keyboard -->
+ <path d="M480 415h-18v18h-18v18h27v-9h27v-18h18v-9z" fill="#c98e6e"/>
+ <path d="M590 415h18v18h18v18h-27v-9h-27v-18h-18v-9z" fill="#c98e6e"/>
+ <!-- collar -->
+ <path d="M513 392l27 18 27-18" fill="#12385f"/>
+</g>
+<!-- desk surface and keyboard -->
+<path d="M272 486H883V506H272Z" fill="#17233e" stroke="#416083" stroke-width="3"/>
+<path d="M452 476H607L627 489H433Z" fill="#0a1022" stroke="#637ba0" stroke-width="2"/>
+<g fill="#67e8f9" opacity=".7"><rect x="454" y="481" width="8" height="4"/><rect x="466" y="481" width="8" height="4"/><rect x="478" y="481" width="8" height="4"/><rect x="490" y="481" width="8" height="4"/><rect x="502" y="481" width="8" height="4"/><rect x="514" y="481" width="8" height="4"/><rect x="526" y="481" width="8" height="4"/><rect x="538" y="481" width="8" height="4"/><rect x="550" y="481" width="8" height="4"/><rect x="562" y="481" width="8" height="4"/><rect x="574" y="481" width="8" height="4"/></g>
+<!-- glowing desk edge -->
+<path d="M272 507H883" stroke="url(#cyanGlow)" stroke-width="5" filter="url(#glow)"/>
+<!-- desk tower with LJ monogram -->
+<rect x="858" y="412" width="83" height="118" fill="#10172c" stroke="#405b7e" stroke-width="3"/>
+<rect x="870" y="425" width="59" height="92" fill="#0a1225" stroke="#253f60" stroke-width="2"/>
+<circle cx="899" cy="442" r="17" fill="#112444" stroke="#22d3ee" stroke-width="2"><animate attributeName="opacity" values=".55;1;.55" dur="2.5s" repeatCount="indefinite"/></circle>
+<text x="899" y="447" text-anchor="middle" fill="#dffcff" font-family="monospace" font-size="12" font-weight="bold">LJ</text>
+<!-- wall sign / brand -->
+<g>
+ <rect x="438" y="112" width="324" height="48" fill="#09162c" stroke="#284666" stroke-width="2"/>
+ <text x="600" y="142" text-anchor="middle" fill="#e8f4ff" font-family="monospace" font-size="22" font-weight="bold" letter-spacing="7">LOKRAJ JOSHI</text>
+ <rect x="492" y="162" width="216" height="3" fill="#22d3ee"><animate attributeName="width" values="90;216;90" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<!-- original multiverse sprites flying around the room -->
+<g filter="url(#glow)">
+ <g>
+  <path d="M0 12L22 0L18 12L22 24Z" fill="#22d3ee"/><rect x="7" y="9" width="5" height="5" fill="#081126"/><text x="9" y="14" fill="#e7fbff" font-family="monospace" font-size="4">LJ</text>
+  <path d="M-10 11H0M-8 15H0" stroke="#fb923c" stroke-width="3"/>
+  <animateMotion dur="11s" repeatCount="indefinite" path="M112 315 C250 270 322 190 458 210 S820 185 1082 300"/>
+ </g>
+ <g>
+  <path d="M0 9L18 0L15 9L18 18Z" fill="#a78bfa"/><path d="M-9 8H0" stroke="#22d3ee" stroke-width="3"/>
+  <animateMotion dur="15s" repeatCount="indefinite" path="M1090 320 C940 290 850 235 741 216 S399 210 151 320"/>
+ </g>
+</g>
+<!-- pixel sparkle burst -->
+<g fill="#5eead4" filter="url(#glow)">
+ <rect x="290" y="305" width="8" height="8"><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></rect>
+ <rect x="902" y="305" width="8" height="8"><animate attributeName="opacity" values="1;0;1" dur="3.1s" repeatCount="indefinite"/></rect>
+</g>
+<!-- floor perspective and caption -->
+<path d="M30 536H1170" stroke="#263d5d" stroke-width="3"/>
+<text x="60" y="566" fill="#67e8f9" font-family="monospace" font-size="11" letter-spacing="3">STUDENT BY DAY / SYSTEMS BUILDER BY CURIOSITY</text>
+<text x="1140" y="566" text-anchor="end" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2">ANALYZE · VALIDATE · SHIP</text>
+<text x="600" y="589" text-anchor="middle" fill="#8398b5" font-family="monospace" font-size="9" letter-spacing="2">A SMALL DESK. A WHOLE MULTIVERSE OF IDEAS.</text>
+<!-- scan glow edge -->
+<rect x="28" y="28" width="1144" height="564" fill="none" stroke="#22d3ee" stroke-opacity=".18" stroke-width="2"/>
 </g>
 </svg>
