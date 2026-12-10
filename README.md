@@ -26,7 +26,6 @@
 
 <img src="./assets/operations-deck.svg" width="100%" alt="Animated LJ operations capability deck" />
 
-<a href="https://lokrajjoshi.github.io/Lokrajjoshi/"><img src="./assets/cursor-signal.svg" width="100%" alt="Open Project Multiverse with animated LJ cursor signal" /></a>
 
 <a href="https://lokrajjoshi.github.io/Lokrajjoshi/"><img src="./assets/racing-hud.svg" width="100%" alt="Animated LJ Signal Racing telemetry HUD" /></a>
 

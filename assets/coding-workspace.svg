@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
 <title id="title">Lokraj Joshi’s Multiverse coding room</title>
-<desc id="desc">Original animated pixel-art room: Lokraj codes at a multi-screen desk overlooking Bengaluru at night. Data charts, API checks, quality signals, project worlds, and an LJ signal craft animate around the workspace.</desc>
+<desc id="desc">Original animated pixel-art room: Lokraj codes at a multi-screen desk overlooking Bengaluru at night. Data charts, API checks, quality signals, a student project journal, and an LJ signal craft animate around the workspace.</desc>
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#071126"/><stop offset=".62" stop-color="#101d40"/><stop offset="1" stop-color="#211844"/></linearGradient>
   <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#111a32"/><stop offset="1" stop-color="#080d1c"/></linearGradient>
@@ -155,17 +155,21 @@
 <g fill="#67e8f9" opacity=".7"><rect x="454" y="481" width="8" height="4"/><rect x="466" y="481" width="8" height="4"/><rect x="478" y="481" width="8" height="4"/><rect x="490" y="481" width="8" height="4"/><rect x="502" y="481" width="8" height="4"/><rect x="514" y="481" width="8" height="4"/><rect x="526" y="481" width="8" height="4"/><rect x="538" y="481" width="8" height="4"/><rect x="550" y="481" width="8" height="4"/><rect x="562" y="481" width="8" height="4"/><rect x="574" y="481" width="8" height="4"/></g>
 <!-- glowing desk edge -->
 <path d="M272 507H883" stroke="url(#cyanGlow)" stroke-width="5" filter="url(#glow)"/>
-<!-- open laptop on the desk, angled toward the coder -->
-<g filter="url(#glow)">
- <path d="M690 461L824 461L846 488H672Z" fill="#182744" stroke="#79c8e8" stroke-width="3"/>
- <path d="M705 456L712 389H800L810 456Z" fill="#080d1c" stroke="#22d3ee" stroke-width="3"/>
- <path d="M714 397H798V447H714Z" fill="url(#monitor)"/>
- <path d="M714 397H798V447H714Z" fill="url(#scan)"/>
- <text x="756" y="412" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="7">SIGNAL RUNNER</text>
- <path d="M720 424H745M720 431H770M720 438H755" stroke="#8b5cf6" stroke-width="2"/>
- <circle cx="785" cy="430" r="5" fill="#5eead4"><animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite"/></circle>
- <path d="M695 469H820" stroke="#a8c9e1" stroke-width="2" stroke-dasharray="5 4"/>
- <g fill="#67e8f9"><rect x="709" y="473" width="8" height="4"/><rect x="721" y="473" width="8" height="4"/><rect x="733" y="473" width="8" height="4"/><rect x="745" y="473" width="8" height="4"/><rect x="757" y="473" width="8" height="4"/><rect x="769" y="473" width="8" height="4"/><rect x="781" y="473" width="8" height="4"/><rect x="793" y="473" width="8" height="4"/></g>
+<!-- student project journal: a sketchbook beside the keyboard, with a moving pen -->
+<g>
+ <path d="M690 454L812 454L834 483L710 483Z" fill="#d9e5ee" stroke="#79c8e8" stroke-width="3"/>
+ <path d="M704 458L757 458L777 479L724 479Z" fill="#f1f5f9"/>
+ <path d="M764 458L807 458L827 479L784 479Z" fill="#e2e8f0"/>
+ <path d="M758 457L780 480" stroke="#64748b" stroke-width="2"/>
+ <path d="M714 464L750 464M720 469L755 469M727 474L760 474" stroke="#7894ad" stroke-width="1.5"/>
+ <text x="785" y="466" fill="#15233b" font-family="monospace" font-size="6" font-weight="bold">BUILD LOG</text>
+ <path d="M785 470l3 3 5-6" fill="none" stroke="#0891b2" stroke-width="1.5"/>
+ <path d="M797 470H816M790 475H818" stroke="#718096" stroke-width="1"/>
+ <path d="M733 452L789 438" stroke="#fb923c" stroke-width="4" stroke-linecap="round">
+  <animateTransform attributeName="transform" type="rotate" values="0 733 452;2 733 452;0 733 452" dur="3.2s" repeatCount="indefinite"/>
+ </path>
+ <path d="M730 449L734 452L730 454Z" fill="#fbbf24"/>
+ <circle cx="812" cy="454" r="2" fill="#22d3ee"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle>
 </g>
 <!-- desk tower with LJ monogram -->
 <rect x="858" y="412" width="83" height="118" fill="#10172c" stroke="#405b7e" stroke-width="3"/>
