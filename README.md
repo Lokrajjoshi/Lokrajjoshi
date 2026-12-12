@@ -127,8 +127,6 @@ I work at the intersection of **business insight, technical operations, and qual
 
 ---
 
----
-
 ## Capability Matrix
 
 <table>
