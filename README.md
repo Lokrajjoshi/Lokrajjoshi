@@ -92,7 +92,6 @@ I work at the intersection of **business insight, technical operations, and qual
 <p align="center">
   <a href="https://github.com/Lokrajjoshi/joshi-lms-react"><img src="https://img.shields.io/badge/STUDENT_LMS-6366F1?style=flat-square&logo=react&logoColor=white" alt="Student LMS repository" /></a>
   <a href="https://github.com/Lokrajjoshi/CIA3-Student-Tracker-System"><img src="https://img.shields.io/badge/PROJECT_TRACKER-2563EB?style=flat-square&logo=github&logoColor=white" alt="Student Project Tracker repository" /></a>
-  <a href="https://github.com/Lokrajjoshi/smart-campus-support-dashboard"><img src="https://img.shields.io/badge/SMART_CAMPUS-0EA5E9?style=flat-square&logo=streamlit&logoColor=white" alt="Smart Campus Support Dashboard repository" /></a>
   <a href="https://github.com/Lokrajjoshi?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-0F172A?style=flat-square&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
 
