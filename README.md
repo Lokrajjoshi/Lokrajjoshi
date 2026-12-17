@@ -71,20 +71,6 @@ I work at the intersection of **business insight, technical operations, and qual
 
 ---
 
-## Flagship System — CarePulse
-
-<a href="https://github.com/Lokrajjoshi/CarePulse">
-  <img src="./assets/worlds/carepulse-core.svg" width="100%" alt="Animated CarePulse IT support incident analytics architecture" />
-</a>
-
-**CarePulse** is a reproducible analytics prototype that examines IT support incident histories and their relationship to resolution time. It uses the public UCI Incident Management Process Enriched Event Log to explore reassignments, reopenings, and resolution patterns. It does not predict live incidents.
-
-<p align="center">
-  <a href="https://github.com/Lokrajjoshi/CarePulse"><img src="https://img.shields.io/badge/OPEN_CAREPULSE-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Open CarePulse repository" /></a>
-</p>
-
----
-
 ## Supporting Project Worlds
 
 <img src="./assets/worlds/supporting-worlds.svg" width="100%" alt="Animated Student LMS, Project Tracker, Commerce and Dell Trivia worlds" />
