@@ -96,6 +96,21 @@ I work at the intersection of **business insight, technical operations, and qual
 
 ---
 
+## Open Collaboration Deck
+
+<p align="center"><sub>REAL PROJECTS · REVIEWABLE WORK · WELCOME CONTRIBUTORS</sub></p>
+
+<p align="center">
+  <a href="https://github.com/Lokrajjoshi/smart-campus-support-dashboard/pull/12"><img src="https://img.shields.io/badge/REVIEW-SMART_CAMPUS_PR-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Review Smart Campus collaboration PR" /></a>
+  <a href="https://github.com/Lokrajjoshi/dell-trivia-game/pull/8"><img src="https://img.shields.io/badge/REVIEW-DELL_TRIVIA_PR-F59E0B?style=for-the-badge&logo=github&logoColor=07111f" alt="Review Dell Trivia collaboration PR" /></a>
+  <a href="https://github.com/Lokrajjoshi/CIA3-Student-Tracker-System/pull/5"><img src="https://img.shields.io/badge/REVIEW-API_VALIDATION_PR-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Review Student Tracker collaboration PR" /></a>
+  <a href="https://github.com/Lokrajjoshi/multiverse-portal/pull/3"><img src="https://img.shields.io/badge/REVIEW-PORTAL_PR-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Review Multiverse Portal collaboration PR" /></a>
+</p>
+
+I welcome focused reviews and practical contributions around **data quality, API validation, accessibility, GitHub Pages, and workflow improvement**. Each project includes a clear contribution path, tests, and evidence expectations.
+
+---
+
 ## Interactive Mission — Multiverse Signal Runner
 
 <a href="https://lokrajjoshi.github.io/multiverse-signal-runner/">
